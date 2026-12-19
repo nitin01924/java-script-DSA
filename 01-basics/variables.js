@@ -3,7 +3,7 @@
 const courseName = 'DSA with JavaScript';
 let completedLessons = 0;
 
-completedLessons += 1;
+completedLessons += 5;
 
 console.log(courseName);
 console.log(`Completed lessons: ${completedLessons}`);

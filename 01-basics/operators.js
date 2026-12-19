@@ -1,7 +1,7 @@
 const first = 10;
 const second = 3;
 
-console.log('Addition:', first + second);
+console.log('Addition:', first + second); 
 console.log('Remainder:', first % second);
 console.log('Greater than:', first > second);
 console.log('Strict equality:', first === second);
